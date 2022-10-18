@@ -15,3 +15,13 @@
 ### Commit message 형태
 - `[작업태그] #이슈번호 - 작업내용`
 
+
+# Branch
+- main branch
+  - main branch로 push시 PR이 요구된다. 
+
+- develop branch 
+  - develop branch로 push시 PR이 요구된다.
+  - Approve는 2명 이상이 요구된다.
+  - `viewName/featureName`으로 분기한다.
+  - merge 후 해당 브랜치를 remote에서 삭제한다.
