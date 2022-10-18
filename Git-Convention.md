@@ -15,6 +15,3 @@
 ### Commit message 형태
 - `[작업태그] #이슈번호 - 작업내용`
 
-
-
-# Branch
