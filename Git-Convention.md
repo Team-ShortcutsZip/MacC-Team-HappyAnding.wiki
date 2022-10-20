@@ -4,7 +4,7 @@
 |message|설명|
 |---|---|
 |**Init**|프로젝트 초기 설정|
-|**Feat**|새로운 기능 추가, 디자인 변경사항|
+|**Feat**|새로운 기능 추가, 디자인 변경사항, Extension|
 |**Fix**|버그 수정|
 |**Docs**|문서 (README, templates, Assets)|
 |**Test**|테스트 코드|
