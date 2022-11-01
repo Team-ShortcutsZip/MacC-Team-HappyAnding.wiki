@@ -11,7 +11,7 @@
 |**Refactor**|코드 리팩토링 (성능 개선만 해당)|
 |**Style**|코드 의미에 영향을 주지 않는 변경사항|
 |**Chore**|빌드, 설정 파일, plist, package manager|
-|**Comment|주석만 수정한 경우|
+|**Comment**|주석만 수정한 경우|
 
 
 ### Commit message 형태
