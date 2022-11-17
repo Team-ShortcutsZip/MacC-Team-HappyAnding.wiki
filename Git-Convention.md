@@ -32,4 +32,6 @@
 
 # PR
 - PR Template에 맞춰 작성한다.
+  - UI 변경사항이 크게 존재하는 경우 iPhone SE, ProMax의 스크린샷이 요구된다.
+
 - PR 전, develop rebase 후 PR을 올린다.
