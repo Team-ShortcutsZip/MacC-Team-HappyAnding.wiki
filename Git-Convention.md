@@ -28,3 +28,8 @@
   - Approve는 2명 이상이 요구된다.
   - `viewName/featureName`으로 분기한다.
   - merge 후 해당 브랜치를 remote에서 삭제한다.
+
+
+# PR
+- PR Template에 맞춰 작성한다.
+- PR 전, develop rebase 후 PR을 올린다.
