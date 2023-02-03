@@ -16,7 +16,7 @@
 
 ### Commit message 형태
 - `[작업태그] #이슈번호 - 작업내용`
-- commit 메세지는 모두 영어로 작성하며 작성내용은 동사로 시작한다.
+- commit 메세지는 한국어 또는 영어로 작성하며, 영어로 작성 시에는 동사로 시작한다.
 
 
 # Branch
@@ -26,7 +26,8 @@
 - develop branch 
   - develop branch로 push시 PR이 요구된다.
   - Approve는 2명 이상이 요구된다.
-  - `viewName/featureName`으로 분기한다.
+  - 기능 구현 시 `feature/issueNumber-featureName`으로 분기한다.
+  - 오류 해결 시 `bugfix/issueNumber-bugName`으로 분기한다.
   - merge 후 해당 브랜치를 remote에서 삭제한다.
 
 
