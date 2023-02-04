@@ -29,6 +29,8 @@
   - 기능 구현 시 `feature/issueNumber-featureName`으로 분기한다.
   - 오류 해결 시 `bugfix/issueNumber-bugName`으로 분기한다.
   - merge 후 해당 브랜치를 remote에서 삭제한다.
+    - (merge 시 해당 브랜치는 자동 삭제된다.)
+
 
 
 # PR
